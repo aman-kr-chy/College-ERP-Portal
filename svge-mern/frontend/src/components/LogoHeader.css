@@ -1,0 +1,145 @@
+.logo-header {
+  background-color: var(--white);
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.logo-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.logo-img {
+  height: 80px;
+  width: 80px;
+  object-fit: contain;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: var(--white);
+  padding: 2px;
+  mix-blend-mode: multiply;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.logo:hover .logo-img {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.logo h1 {
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 1.8rem;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  background: linear-gradient(to right, var(--primary), var(--orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+.logo-text-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-subtitle {
+  color: #800000; /* Dark red/maroon as in the image */
+  font-size: 1.1rem;
+  font-style: italic;
+  font-weight: 700;
+  margin: 0;
+  margin-top: 2px;
+  margin-left: 120px; /* Moved slightly more right */
+  letter-spacing: 0.5px;
+}
+
+.logo-header-center {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.partner-box {
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-slate);
+  font-weight: 700;
+}
+
+.partner-text.blue {
+  color: var(--primary);
+}
+
+.partner-text.green {
+  color: #16a34a;
+}
+
+.stats-text {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-left: 1rem;
+}
+
+.stats-text strong {
+  color: var(--text-dark);
+}
+
+.pill-btn {
+  border-radius: var(--radius-full);
+}
+
+.logo-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.registration-info {
+  font-size: 0.85rem;
+  color: #334155;
+  font-weight: 700;
+}
+
+@media (max-width: 992px) {
+  .logo-header-center {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .logo-header-right {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo h1 {
+    font-size: 1.2rem !important;
+  }
+  .logo-subtitle {
+    margin-left: 0 !important;
+    font-size: 0.9rem !important;
+  }
+  .logo {
+    flex-direction: column;
+    text-align: center;
+  }
+  .logo-header-container {
+    justify-content: center;
+    padding: 1rem;
+  }
+  .registration-info {
+    text-align: center;
+  }
+}

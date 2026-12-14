@@ -1,0 +1,146 @@
+/* VisionMission.css */
+.vm-page-wrapper {
+  background-color: #f8fafc;
+  min-height: 100vh;
+  padding-bottom: 5rem;
+}
+
+.vm-header-banner {
+  background: linear-gradient(135deg, #1e1b4b, #312e81);
+  color: white;
+  padding: 5rem 0;
+  text-align: center;
+  margin-bottom: 4rem;
+  border-bottom: 5px solid #6366f1;
+}
+
+.vm-page-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 0 0 1rem 0;
+}
+
+.vm-page-subtitle {
+  font-size: 1.25rem;
+  color: #c7d2fe;
+  margin: 0;
+}
+
+.vm-content-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.vm-section {
+  margin-bottom: 4rem;
+}
+
+.vm-section-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.vm-section-header h2 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+.vm-icon {
+  padding: 0.5rem;
+  border-radius: 0.75rem;
+}
+
+.vision-icon {
+  background-color: #e0e7ff;
+  color: #4f46e5;
+}
+
+.mission-icon {
+  background-color: #fce7f3;
+  color: #db2777;
+}
+
+.vm-card {
+  background: white;
+  border-radius: 1rem;
+  padding: 3rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.vision-card {
+  border-top: 4px solid #4f46e5;
+}
+
+.mission-card {
+  border-top: 4px solid #db2777;
+}
+
+.vm-statement {
+  font-size: 1.35rem;
+  color: #334155;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+  margin: 0 0 2.5rem 0;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.vm-points-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.vm-points-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  font-size: 1.1rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.point-icon {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background-color: #f1f5f9;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0ea5e9;
+  margin-top: 0.25rem;
+}
+
+.vm-points-list strong {
+  display: block;
+  color: #0f172a;
+  font-size: 1.15rem;
+  margin-bottom: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .vm-card {
+    padding: 2rem;
+  }
+  
+  .vm-statement {
+    font-size: 1.15rem;
+  }
+  
+  .vm-section-header h2 {
+    font-size: 1.75rem;
+  }
+}

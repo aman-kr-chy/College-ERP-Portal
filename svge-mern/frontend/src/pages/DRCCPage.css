@@ -1,0 +1,431 @@
+.drcc-page-container {
+  background-color: #ffffff;
+  color: var(--text-dark);
+}
+
+.drcc-page-container .section-padding {
+  padding: 2rem 0;
+}
+
+/* Info Grid Section */
+.drcc-info-grid {
+  display: flex;
+  gap: 4rem;
+}
+
+.drcc-info-left {
+  flex: 1;
+}
+
+.drcc-info-left h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.drcc-fullname {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  display: block;
+  margin-bottom: 2rem;
+}
+
+.drcc-info-left p {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.drcc-info-left p strong {
+  color: var(--text-dark);
+}
+
+.drcc-features-right {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.drcc-feature-card {
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  background: var(--white);
+}
+
+.drcc-feature-card:hover {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-5px);
+}
+
+.drcc-f-icon {
+  color: var(--orange);
+  margin-bottom: 1rem;
+  width: 32px;
+  height: 32px;
+}
+
+.drcc-feature-card p {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+/* 7 Nischay Banner */
+.drcc-yojana-banner {
+  background-color: #fde047; /* Yellow */
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.drcc-yojana-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  color: #a16207;
+}
+
+.bihar-logo-placeholder {
+  width: 48px;
+  height: 48px;
+  border: 2px solid #a16207;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.drcc-yojana-text {
+  margin-bottom: 3rem;
+  color: #1e3a8a; /* Deep blue text for contrast */
+}
+
+.drcc-yojana-text h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.drcc-large-number {
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.drcc-yojana-text h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  color: #1e40af;
+}
+
+.drcc-yojana-text p {
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.drcc-yojana-badges {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  width: 100%;
+}
+
+.yojana-badge {
+  background: #1e3a8a;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.yojana-badge .y-icon {
+  background: white;
+  color: #1e3a8a;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.drcc-yojana-english {
+  text-align: center;
+  margin-top: 2rem;
+  color: var(--text-dark);
+}
+
+.drcc-yojana-english p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.explore-link {
+  margin-top: 1rem;
+  font-size: 0.9rem !important;
+}
+
+.official-link {
+  color: var(--orange-btn);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+/* Schemes Cards */
+.drcc-section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.drcc-section-header h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.drcc-section-header h2 span {
+  color: var(--orange-btn);
+}
+
+.drcc-section-header p {
+  color: var(--text-muted);
+}
+
+.drcc-schemes-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.drcc-scheme-card {
+  height: 250px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.4s ease;
+}
+
+.drcc-scheme-card:hover {
+  transform: translateY(-5px);
+}
+
+.scheme-kyp {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80') center/cover;
+}
+
+.scheme-bhatta {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80') center/cover;
+}
+
+.drcc-scheme-card h3 {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+/* Table */
+.drcc-table-wrap {
+  border: 1px solid var(--border-light);
+}
+
+.drcc-table th {
+  background-color: var(--bg-slate);
+  color: var(--text-dark);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.drcc-table td {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.drcc-table tbody tr:hover {
+  background-color: #f0fdfa; /* light teal hover */
+}
+
+/* Flowchart */
+.drcc-flowchart {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.flow-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+}
+
+.flow-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 30%;
+  position: relative;
+}
+
+.flow-icon-wrapper {
+  background: var(--orange-btn); /* Using Medical Sky Blue */
+  padding: 1rem;
+  border-radius: 50%;
+  margin-bottom: 1.5rem;
+  color: white;
+  box-shadow: 0 10px 15px -3px rgba(14, 165, 233, 0.3); /* sky blue shadow */
+  transition: transform 0.3s ease;
+  z-index: 2;
+  position: relative;
+}
+
+.flow-step:hover .flow-icon-wrapper {
+  transform: scale(1.1);
+  background: var(--primary); /* Hover to Teal */
+}
+
+.flow-content h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+}
+
+.flow-content p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.flow-arrow {
+  position: absolute;
+  color: var(--orange);
+  font-size: 2rem;
+}
+
+.arrow-right {
+  top: 15px;
+  right: -30%;
+}
+
+.arrow-down {
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%) rotate(90deg);
+  margin-top: 10px;
+}
+
+.arrow-left {
+  top: 15px;
+  left: -30%;
+  transform: rotate(180deg);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .drcc-info-grid {
+    flex-direction: column;
+    gap: 3rem;
+  }
+  
+  .drcc-yojana-badges {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .drcc-yojana-logo {
+    position: static;
+    margin-bottom: 2rem;
+  }
+  
+  .drcc-schemes-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .flow-row {
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+  }
+  
+  .flow-step {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .flow-arrow {
+    display: none; /* Hide arrows on mobile for simplicity, they stack vertically */
+  }
+}
+
+/* Documents Table */
+.drcc-docs-table-wrap {
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.drcc-docs-table th {
+  background-color: #e0f2fe; /* Light medical blue from theme */
+  color: var(--text-dark);
+  font-weight: 700;
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 1.25rem;
+}
+
+.drcc-docs-table td {
+  text-align: center;
+  padding: 1.25rem;
+  font-size: 0.9rem;
+}
+
+.drcc-docs-table td.doc-name {
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.drcc-docs-table td.doc-note {
+  color: var(--text-muted);
+}

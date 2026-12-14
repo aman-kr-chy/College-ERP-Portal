@@ -1,0 +1,21 @@
+.map-section {
+  background-color: var(--white);
+}
+
+.map-container {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: var(--transition);
+  background-color: var(--bg-slate);
+}
+
+.map-container:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
+}
+
+.map-container iframe {
+  display: block;
+  width: 100%;
+}

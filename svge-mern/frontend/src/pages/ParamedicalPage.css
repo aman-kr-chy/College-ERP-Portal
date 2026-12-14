@@ -1,0 +1,231 @@
+.paramedical-page {
+  background-color: var(--bg-light);
+}
+
+.paramedical-banner {
+  background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover;
+  padding: 8rem 0 5rem;
+  color: white;
+  text-align: center;
+}
+
+.paramedical-banner-content h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: #fb923c; /* orange-300 */
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.paramedical-banner-content p {
+  font-size: 1.25rem;
+  max-width: 800px;
+  margin: 0 auto;
+  opacity: 0.9;
+}
+
+.paramedical-about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.paramedical-about-text p {
+  color: var(--text-dark);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-size: 1.05rem;
+}
+
+.paramedical-mission {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  border-top: 4px solid var(--primary);
+}
+
+.paramedical-mission h3 {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.paramedical-mission ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.paramedical-mission li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.course-cards-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.paramedical-course-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.paramedical-course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+.paramedical-course-header {
+  padding: 2rem;
+  color: white;
+  position: relative;
+}
+
+.dmlt-header { background: linear-gradient(135deg, #0284c7, #0369a1); }
+.bmlt-header { background: linear-gradient(135deg, #0369a1, #0c4a6e); }
+.dota-header { background: linear-gradient(135deg, #ea580c, #c2410c); }
+.bott-header { background: linear-gradient(135deg, #c2410c, #7c2d12); }
+.dpt-header { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+.bpt-header { background: linear-gradient(135deg, #6d28d9, #4c1d95); }
+.drit-header { background: linear-gradient(135deg, #10b981, #047857); }
+.brit-header { background: linear-gradient(135deg, #047857, #064e3b); }
+
+.paramedical-course-header h3 {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.paramedical-course-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 1rem;
+}
+
+.paramedical-course-header .meta-info {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.9rem;
+  background: rgba(255,255,255,0.15);
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  flex-wrap: wrap;
+}
+
+.paramedical-course-body {
+  padding: 2rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.paramedical-course-body .course-overview {
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  font-size: 1.05rem;
+}
+
+.paramedical-course-body .details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  flex: 1;
+}
+
+.paramedical-course-body .details-grid.single-col {
+  grid-template-columns: 1fr;
+}
+
+.paramedical-course-body h4 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 0.5rem;
+}
+
+.paramedical-course-body ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.paramedical-course-body li {
+  margin-bottom: 0.5rem;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  position: relative;
+  padding-left: 1rem;
+}
+
+.paramedical-course-body li::before {
+  content: '→';
+  color: var(--orange);
+  position: absolute;
+  left: 0;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+
+.feature-box {
+  background: white;
+  padding: 3rem;
+  border-radius: 12px;
+  box-shadow: var(--shadow-md);
+  border: 1px solid #e2e8f0;
+}
+
+.feature-box h3 {
+  color: var(--primary);
+}
+
+.feature-box.highlight {
+  border-top: 4px solid var(--orange);
+}
+
+.feature-box.highlight h3 {
+  color: var(--orange);
+}
+
+@media (max-width: 1200px) {
+  .course-cards-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 992px) {
+  .paramedical-about-grid,
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .paramedical-course-body .details-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

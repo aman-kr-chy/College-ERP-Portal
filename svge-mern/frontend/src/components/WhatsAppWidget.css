@@ -1,0 +1,111 @@
+.contact-widgets-container {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  z-index: 1000;
+}
+
+/* ── Shared button wrapper (holds the pulse rings) ── */
+.whatsapp-widget,
+.call-widget {
+  position: relative;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  z-index: 1;
+  text-decoration: none;
+}
+
+/* ── Brand colours ── */
+.whatsapp-widget { background-color: #25D366; }
+.call-widget    { background-color: #007bff; }
+
+/* ── Pulse rings via ::before and ::after ── */
+.whatsapp-widget::before,
+.whatsapp-widget::after,
+.call-widget::before,
+.call-widget::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  animation: pulse-ring 2s ease-out infinite;
+}
+
+/* Second ring — starts slightly delayed for layered look */
+.whatsapp-widget::after,
+.call-widget::after {
+  animation-delay: 0.7s;
+}
+
+/* WhatsApp — green rings */
+.whatsapp-widget::before,
+.whatsapp-widget::after {
+  background: rgba(37, 211, 102, 0.45);
+}
+
+/* Call — blue rings */
+.call-widget::before,
+.call-widget::after {
+  background: rgba(0, 123, 255, 0.45);
+}
+
+/* ── Keyframes ── */
+@keyframes pulse-ring {
+  0%   { transform: scale(1);    opacity: 0.8; }
+  80%  { transform: scale(1.85); opacity: 0;   }
+  100% { transform: scale(1.85); opacity: 0;   }
+}
+
+/* ── Hover: pause pulse + scale up ── */
+.whatsapp-widget:hover,
+.call-widget:hover {
+  transform: scale(1.12);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  color: white;
+}
+
+.whatsapp-widget:hover::before,
+.whatsapp-widget:hover::after,
+.call-widget:hover::before,
+.call-widget:hover::after {
+  animation-play-state: paused;
+}
+
+/* ── Icon size ── */
+.contact-icon {
+  width: 32px;
+  height: 32px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .contact-widgets-container {
+    bottom: 20px;
+    right: 20px;
+    gap: 14px;
+  }
+
+  .whatsapp-widget,
+  .call-widget {
+    width: 52px;
+    height: 52px;
+  }
+
+  .contact-icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+

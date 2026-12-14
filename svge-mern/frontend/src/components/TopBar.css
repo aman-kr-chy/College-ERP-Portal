@@ -1,0 +1,50 @@
+.topbar {
+  background-color: #1d4ed8;
+  color: var(--white);
+  padding: 0.5rem 0;
+  font-size: 0.8rem;
+}
+
+.topbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.topbar-left, .topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.topbar-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .desktop-only {
+    display: none;
+  }
+  .topbar-container {
+    justify-content: center;
+  }
+  .topbar-right {
+    display: none; /* hide on very small screens for space */
+  }
+}
+
+@media (max-width: 768px) {
+  .topbar-left {
+    flex-wrap: wrap !important;
+    white-space: normal !important;
+    justify-content: center;
+  }
+  .topbar-container {
+    flex-wrap: wrap !important;
+  }
+}

@@ -1,0 +1,395 @@
+/* StudentDashboard.css */
+
+.student-dashboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Welcome Banner */
+.welcome-banner {
+  background: linear-gradient(135deg, #0ea5e9, #2563eb, #4f46e5);
+  background-size: 200% 200%;
+  animation: gradientPan 8s ease infinite;
+  border-radius: 1.25rem;
+  padding: 2.5rem 3rem;
+  margin-bottom: 2.5rem;
+  color: white;
+  box-shadow: 0 20px 25px -5px rgba(37, 99, 235, 0.25), 0 8px 10px -6px rgba(37, 99, 235, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.welcome-banner::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, rgba(255,255,255,0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+@keyframes gradientPan {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.welcome-text h1 {
+  font-size: 2.25rem;
+  font-weight: 800;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.025em;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.welcome-text p {
+  margin: 0;
+  color: #e0e7ff;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.btn-download-id {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  color: #2563eb;
+  padding: 0.875rem 1.75rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  font-size: 1rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 1;
+}
+
+.btn-download-id:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.15), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.btn-download-id:active {
+  transform: translateY(0);
+}
+
+/* Sections Common Styling */
+.dashboard-section {
+  background-color: white;
+  border-radius: 1.25rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.025);
+  border: 1px solid #f1f5f9;
+  overflow: hidden;
+  margin-bottom: 2.5rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.dashboard-section:hover {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+}
+
+.section-header {
+  padding: 1.25rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+.profile-header {
+  background-color: #f8fafc;
+}
+
+.fee-header {
+  background-color: #f0fdf4;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.profile-title {
+  color: #0f172a;
+}
+
+.fee-title {
+  color: #166534;
+}
+
+.badge {
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.35rem 1rem;
+  border-radius: 9999px;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+
+.badge-blue {
+  background-color: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
+}
+
+.btn-receipt {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: #16a34a;
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(22, 163, 74, 0.2);
+}
+
+.btn-receipt:hover {
+  background-color: #15803d;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 8px -1px rgba(22, 163, 74, 0.3);
+}
+
+/* Profile Content */
+.section-content {
+  padding: 2.5rem;
+}
+
+.profile-grid-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3.5rem;
+  align-items: flex-start;
+}
+
+.profile-picture-wrapper {
+  flex-shrink: 0;
+  position: relative;
+}
+
+.profile-picture {
+  width: 10rem;
+  height: 10rem;
+  object-fit: cover;
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.05);
+  border: 4px solid white;
+  background-color: white;
+  transition: transform 0.3s ease;
+}
+
+.profile-picture:hover {
+  transform: scale(1.05) rotate(-2deg);
+}
+
+.profile-picture-placeholder {
+  width: 10rem;
+  height: 10rem;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid white;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  color: #94a3b8;
+}
+
+.profile-details-grid {
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+}
+
+.detail-item {
+  padding: 0.5rem;
+  border-radius: 0.75rem;
+  transition: background-color 0.2s;
+}
+
+.detail-item:hover {
+  background-color: #f8fafc;
+}
+
+.detail-label {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin: 0 0 0.4rem 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.detail-value {
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.detail-full-width {
+  grid-column: 1 / -1;
+}
+
+/* Fee Overview Content */
+.fee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.fee-card {
+  padding: 1.75rem;
+  border-radius: 1rem;
+  border: 1px solid #e2e8f0;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fee-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+}
+
+.fee-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+}
+
+.fee-card-neutral {
+  background-color: #f8fafc;
+}
+.fee-card-neutral::before {
+  background-color: #94a3b8;
+}
+.fee-card-neutral .fee-label { color: #64748b; }
+.fee-card-neutral .fee-amount { color: #1e293b; }
+
+.fee-card-success {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+.fee-card-success::before {
+  background-color: #22c55e;
+}
+.fee-card-success .fee-label { color: #166534; }
+.fee-card-success .fee-amount { color: #15803d; }
+
+.fee-card-danger {
+  background-color: #fef2f2;
+  border-color: #fecaca;
+}
+.fee-card-danger::before {
+  background-color: #ef4444;
+}
+.fee-card-danger .fee-label { color: #991b1b; }
+.fee-card-danger .fee-amount { color: #b91c1c; }
+
+.fee-card-warning {
+  background-color: #fffbeb;
+  border-color: #fde68a;
+}
+.fee-card-warning::before {
+  background-color: #f59e0b;
+}
+.fee-card-warning .fee-label { color: #92400e; }
+.fee-card-warning .fee-amount { color: #b45309; }
+
+.fee-label {
+  font-size: 0.9rem;
+  margin: 0 0 0.5rem 0;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.fee-amount {
+  font-weight: 800;
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.02em;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .welcome-banner {
+    flex-direction: column;
+    padding: 1.5rem;
+    gap: 1.5rem;
+    text-align: center;
+  }
+  
+  .welcome-text h1 {
+    font-size: 1.75rem;
+  }
+  
+  .btn-download-id {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .profile-grid-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+  
+  .profile-details-flex {
+    width: 100%;
+  }
+  
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .fee-summary-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .fee-card {
+    padding: 1.25rem;
+  }
+  
+  .section-content {
+    padding: 1.5rem;
+  }
+  
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}

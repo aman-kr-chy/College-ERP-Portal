@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/jpeg" href="/logo.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <!-- First hero slide: start fetching before React boots, not after. -->
+    <link rel="preload" as="image" href="/Management.webp" fetchpriority="high" />
+    <title>Bihar Institute of Health & Management Studies (BIHMS)</title>
+  </head>
+  <body>
+    <div id="root">
+      <style>
+        .initial-loader-container {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          width: 100vw;
+          background-color: #f8fafc;
+        }
+        .initial-loader-spinner {
+          width: 50px;
+          height: 50px;
+          border: 5px solid #e2e8f0;
+          border-top: 5px solid #0891b2;
+          border-radius: 50%;
+          animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+          0% { transform: rotate(0deg); }
+          100% { transform: rotate(360deg); }
+        }
+      </style>
+      <div class="initial-loader-container">
+        <div class="initial-loader-spinner"></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
